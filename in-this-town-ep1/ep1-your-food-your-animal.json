@@ -1,0 +1,252 @@
+{
+ "name": "Max",
+ "shirt": "#ff6a00",
+ "count": 40,
+ "reps": 500,
+ "years": 6,
+ "duration": 62,
+ "captionColor": "#ffeb44",
+ "shots": [
+  {
+   "at": 0,
+   "scene": "street"
+  },
+  {
+   "at": 3.2,
+   "scene": "hero"
+  },
+  {
+   "at": 5.8,
+   "scene": "pitch",
+   "id": 2,
+   "food": "carrot"
+  },
+  {
+   "at": 7.2,
+   "scene": "pet",
+   "pet": "frog"
+  },
+  {
+   "at": 9.6,
+   "scene": "shrug"
+  },
+  {
+   "at": 11.0,
+   "scene": "pitch",
+   "id": 1,
+   "food": "apple"
+  },
+  {
+   "at": 12.0,
+   "scene": "flight",
+   "kind": "river",
+   "food": "apple"
+  },
+  {
+   "at": 13.6,
+   "scene": "pet",
+   "pet": "fox",
+   "coins": true
+  },
+  {
+   "at": 16.0,
+   "scene": "pitch",
+   "id": 4,
+   "food": "banana"
+  },
+  {
+   "at": 17.2,
+   "scene": "flight",
+   "food": "banana"
+  },
+  {
+   "at": 18.6,
+   "scene": "garage"
+  },
+  {
+   "at": 21.8,
+   "scene": "pitch",
+   "id": 0,
+   "food": "steak"
+  },
+  {
+   "at": 23.0,
+   "scene": "flight",
+   "food": "steak"
+  },
+  {
+   "at": 24.4,
+   "scene": "walk"
+  },
+  {
+   "at": 26.0,
+   "scene": "door"
+  },
+  {
+   "at": 28.0,
+   "scene": "best"
+  },
+  {
+   "at": 29.4,
+   "scene": "reward"
+  },
+  {
+   "at": 31.4,
+   "scene": "timer"
+  },
+  {
+   "at": 33.0,
+   "scene": "flock"
+  },
+  {
+   "at": 35.6,
+   "scene": "coins"
+  },
+  {
+   "at": 38.0,
+   "scene": "pool"
+  },
+  {
+   "at": 40.0,
+   "scene": "rest"
+  },
+  {
+   "at": 42.5,
+   "scene": "gym",
+   "id": 5
+  },
+  {
+   "at": 48.0,
+   "scene": "pitch",
+   "id": 5,
+   "food": "burger"
+  },
+  {
+   "at": 49.5,
+   "scene": "flight",
+   "food": "burger"
+  },
+  {
+   "at": 51.0,
+   "scene": "clouds"
+  },
+  {
+   "at": 54.5,
+   "scene": "lineup"
+  },
+  {
+   "at": 57.0,
+   "scene": "aerial"
+  }
+ ],
+ "lines": [
+  [
+   0,
+   "In this town, the food you throw picks your pet."
+  ],
+  [
+   3.2,
+   "I'm Max. You commented a food. Let's see your animal."
+  ],
+  [
+   5.8,
+   "Jake said carrot."
+  ],
+  [
+   7.2,
+   "A carrot goes ten feet. Jake gets a frog."
+  ],
+  [
+   9.6,
+   "Sorry, Jake."
+  ],
+  [
+   11.0,
+   "Mia said apple."
+  ],
+  [
+   12.0,
+   "Over the river!"
+  ],
+  [
+   13.6,
+   "A fox. And foxes pay rent."
+  ],
+  [
+   16.0,
+   "Leo said banana."
+  ],
+  [
+   17.2,
+   "Over the hill."
+  ],
+  [
+   18.6,
+   "Now Leo has a gorilla living in his garage."
+  ],
+  [
+   21.8,
+   "Somebody said steak."
+  ],
+  [
+   23.0,
+   "Over the mountain."
+  ],
+  [
+   24.4,
+   "A lion walked straight to their front door."
+  ],
+  [
+   28.0,
+   "And the best part?"
+  ],
+  [
+   29.4,
+   "He brought them money."
+  ],
+  [
+   31.4,
+   "Sam said ice cream. We don't have ice cream."
+  ],
+  [
+   33.0,
+   "Forty penguins showed up anyway."
+  ],
+  [
+   35.6,
+   "They pay Sam every Friday."
+  ],
+  [
+   38.0,
+   "Sam quit his job."
+  ],
+  [
+   40.0,
+   "He hasn't worked in six years."
+  ],
+  [
+   42.5,
+   "Then Grandma commented."
+  ],
+  [
+   44.5,
+   "She did five hundred pull-ups first."
+  ],
+  [
+   48.0,
+   "Then she threw a burger."
+  ],
+  [
+   51.0,
+   "Day three. Still in the air."
+  ],
+  [
+   54.5,
+   "So, frog or lion. Where do you land?"
+  ],
+  [
+   57.0,
+   "Comment your food. Your animal is next."
+  ]
+ ]
+}
