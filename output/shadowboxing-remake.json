@@ -1,0 +1,572 @@
+{
+ "name": "Max",
+ "shirt": "#2f7bff",
+ "count": 1,
+ "reps": 1,
+ "years": 1,
+ "captionColor": "#ffffff",
+ "duration": 65.6,
+ "hero": {
+  "id": 4,
+  "look": {
+   "shirt": "#2f9e5a",
+   "pants": "#2b3a66",
+   "skin": "#f0c08a",
+   "hair": "#c25a1c"
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "scene": "school",
+   "cam": "two",
+   "mood": "flat"
+  },
+  {
+   "at": 1.833,
+   "scene": "school",
+   "cam": "me",
+   "mood": "angry"
+  },
+  {
+   "at": 4.333,
+   "scene": "school",
+   "cam": "wide",
+   "mood": "flat"
+  },
+  {
+   "at": 7.533,
+   "scene": "school",
+   "cam": "desk",
+   "mood": "flat"
+  },
+  {
+   "at": 10.533,
+   "scene": "school",
+   "cam": "me",
+   "mood": "angry"
+  },
+  {
+   "at": 12.333,
+   "scene": "school",
+   "cam": "two",
+   "mood": "shock"
+  },
+  {
+   "at": 13.1,
+   "scene": "school",
+   "cam": "me",
+   "mood": "angry"
+  },
+  {
+   "at": 16.4,
+   "scene": "school",
+   "cam": "two",
+   "mood": "flat"
+  },
+  {
+   "at": 21.6,
+   "scene": "school",
+   "cam": "him"
+  },
+  {
+   "at": 22.667,
+   "scene": "school",
+   "cam": "two",
+   "mood": "flat"
+  },
+  {
+   "at": 25.233,
+   "scene": "school",
+   "cam": "two",
+   "mood": "angry"
+  },
+  {
+   "at": 29.3,
+   "scene": "school",
+   "cam": "him"
+  },
+  {
+   "at": 31.9,
+   "scene": "school",
+   "cam": "side",
+   "mood": "angry"
+  },
+  {
+   "at": 35.167,
+   "scene": "school",
+   "place": "hall",
+   "mood": "flat"
+  },
+  {
+   "at": 37.3,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "wide",
+   "punch": true
+  },
+  {
+   "at": 39.4,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "eat",
+   "mood": "flat",
+   "punch": true
+  },
+  {
+   "at": 43.767,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "me",
+   "mood": "angry"
+  },
+  {
+   "at": 45.233,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "two",
+   "mood": "angry"
+  },
+  {
+   "at": 49.933,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "him"
+  },
+  {
+   "at": 52.033,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "him"
+  },
+  {
+   "at": 53.533,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "me",
+   "mood": "shock"
+  },
+  {
+   "at": 54.6,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "two",
+   "sign": true,
+   "mood": "shock"
+  },
+  {
+   "at": 58.567,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "me",
+   "mood": "shock"
+  },
+  {
+   "at": 61.867,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "him",
+   "punch": true
+  },
+  {
+   "at": 64.867,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "two",
+   "punch": true,
+   "mood": "flat"
+  }
+ ],
+ "words": [
+  [
+   0.2,
+   1.68,
+   "HUSS!"
+  ],
+  [
+   1.9,
+   2.63,
+   "\"What the fuck"
+  ],
+  [
+   2.8,
+   3.23,
+   "is wrong with"
+  ],
+  [
+   3.4,
+   4.28,
+   "my homeboy?"
+  ],
+  [
+   4.7,
+   5.13,
+   "This dude won't"
+  ],
+  [
+   5.3,
+   5.83,
+   "stop fucking"
+  ],
+  [
+   6.0,
+   6.83,
+   "SHADOWBOXING"
+  ],
+  [
+   7.0,
+   7.33,
+   "ME."
+  ],
+  [
+   7.5,
+   8.08,
+   "I'm sitting in"
+  ],
+  [
+   8.25,
+   9.08,
+   "first period,"
+  ],
+  [
+   9.25,
+   9.58,
+   "minding my"
+  ],
+  [
+   9.75,
+   10.33,
+   "business."
+  ],
+  [
+   10.6,
+   11.58,
+   "Then behind me"
+  ],
+  [
+   11.75,
+   12.13,
+   "I hear\u2014"
+  ],
+  [
+   12.3,
+   12.98,
+   "HUSS!"
+  ],
+  [
+   13.2,
+   13.53,
+   "Bro."
+  ],
+  [
+   13.7,
+   14.53,
+   "It's EIGHT IN"
+  ],
+  [
+   14.7,
+   15.03,
+   "THE FUCKING"
+  ],
+  [
+   15.2,
+   16.18,
+   "MORNING."
+  ],
+  [
+   16.5,
+   17.23,
+   "I turn around"
+  ],
+  [
+   17.4,
+   18.23,
+   "and this dumbass"
+  ],
+  [
+   18.4,
+   18.63,
+   "is throwing"
+  ],
+  [
+   18.8,
+   19.43,
+   "combinations"
+  ],
+  [
+   19.6,
+   20.03,
+   "at the air"
+  ],
+  [
+   20.2,
+   20.63,
+   "next to my"
+  ],
+  [
+   20.8,
+   21.18,
+   "face."
+  ],
+  [
+   21.6,
+   22.23,
+   "Not even hitting"
+  ],
+  [
+   22.4,
+   22.63,
+   "me."
+  ],
+  [
+   22.85,
+   23.63,
+   "Just fighting the"
+  ],
+  [
+   23.8,
+   24.98,
+   "fucking OXYGEN."
+  ],
+  [
+   25.4,
+   25.98,
+   "Bro."
+  ],
+  [
+   26.2,
+   26.93,
+   "Can you PLEASE"
+  ],
+  [
+   27.1,
+   27.83,
+   "act normal for"
+  ],
+  [
+   28.0,
+   28.78,
+   "one class?\""
+  ],
+  [
+   29.4,
+   29.73,
+   "He looks at"
+  ],
+  [
+   29.9,
+   30.18,
+   "me."
+  ],
+  [
+   30.6,
+   31.18,
+   "\"I'm training.\""
+  ],
+  [
+   32.0,
+   32.23,
+   "TRAINING"
+  ],
+  [
+   32.4,
+   33.13,
+   "FOR WHAT?"
+  ],
+  [
+   33.3,
+   34.03,
+   "THE FUCKING"
+  ],
+  [
+   34.2,
+   34.43,
+   "SPELLING"
+  ],
+  [
+   34.6,
+   34.98,
+   "BEE?"
+  ],
+  [
+   35.35,
+   35.68,
+   "I walk into"
+  ],
+  [
+   35.85,
+   36.58,
+   "the hallway."
+  ],
+  [
+   36.85,
+   37.28,
+   "HUSS!"
+  ],
+  [
+   37.5,
+   37.68,
+   "I go to"
+  ],
+  [
+   37.85,
+   38.28,
+   "lunch."
+  ],
+  [
+   38.5,
+   39.38,
+   "HUSS!"
+  ],
+  [
+   39.6,
+   39.68,
+   "THIS"
+  ],
+  [
+   39.85,
+   40.63,
+   "MOTHERFUCKER IS"
+  ],
+  [
+   40.8,
+   41.43,
+   "SHADOWBOXING"
+  ],
+  [
+   41.6,
+   41.73,
+   "ME WHILE"
+  ],
+  [
+   41.9,
+   42.43,
+   "I'M TRYING TO"
+  ],
+  [
+   42.6,
+   43.38,
+   "EAT A SANDWICH."
+  ],
+  [
+   44.1,
+   44.93,
+   "I've had enough."
+  ],
+  [
+   45.15,
+   45.93,
+   "\"WHO THE FUCK"
+  ],
+  [
+   46.1,
+   46.43,
+   "ARE YOU EVEN"
+  ],
+  [
+   46.6,
+   46.93,
+   "TRAINING"
+  ],
+  [
+   47.1,
+   47.73,
+   "TO FIGHT?\""
+  ],
+  [
+   48.0,
+   49.18,
+   "He finally stops."
+  ],
+  [
+   50.0,
+   50.63,
+   "Looks me dead"
+  ],
+  [
+   50.8,
+   51.18,
+   "in the eyes."
+  ],
+  [
+   52.4,
+   53.18,
+   "\"You.\""
+  ],
+  [
+   53.8,
+   54.28,
+   "ME?"
+  ],
+  [
+   54.6,
+   55.58,
+   "\"Yeah bro,"
+  ],
+  [
+   55.75,
+   56.08,
+   "I signed us"
+  ],
+  [
+   56.25,
+   56.33,
+   "up for the"
+  ],
+  [
+   56.5,
+   56.58,
+   "school"
+  ],
+  [
+   56.75,
+   57.33,
+   "boxing match"
+  ],
+  [
+   57.5,
+   58.18,
+   "tomorrow.\""
+  ],
+  [
+   58.7,
+   59.33,
+   "BRO."
+  ],
+  [
+   59.5,
+   59.83,
+   "I DIDN'T EVEN"
+  ],
+  [
+   60.0,
+   60.33,
+   "KNOW I WAS"
+  ],
+  [
+   60.5,
+   61.48,
+   "FUCKING FIGHTING."
+  ],
+  [
+   62.2,
+   63.03,
+   "Then this dumbass"
+  ],
+  [
+   63.2,
+   63.63,
+   "looks at me"
+  ],
+  [
+   63.8,
+   64.58,
+   "one more time."
+  ],
+  [
+   64.85,
+   65.38,
+   "HUSS!"
+  ]
+ ]
+}
