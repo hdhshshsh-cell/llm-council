@@ -1,0 +1,19 @@
+{
+  "name": "Party", "shirt": "#ff7a1a", "count": 10, "reps": 10, "years": 1,
+  "captionColor": "#ffffff", "duration": 13.2,
+  "shots": [
+    {"at": 0, "scene": "street"},
+    {"at": 0.533, "scene": "dance", "place": "street", "id": 4, "move": 0,
+     "look": {"shirt": "#ff7a1a", "pants": "#2b2f3a", "skin": "#c98a5a", "hair": "#1d1520", "cap": "#1f6bff"}},
+    {"at": 3.467, "scene": "giant", "monster": "slime", "cam": "high"},
+    {"at": 5.567, "scene": "dance", "place": "field", "id": 5, "move": 3,
+     "look": {"shirt": "#14c1b0", "pants": "#7a35be"}},
+    {"at": 7.333, "scene": "dance", "place": "garage", "id": 2, "move": 2, "buddy": "imp",
+     "look": {"shirt": "#ffd21a", "skin": "#7a4426", "hair": "#2a1a14", "bun": true, "pants": "#ffffff"}},
+    {"at": 9.2, "scene": "dance", "place": "park", "id": 1, "move": 4,
+     "look": {"shirt": "#e83a4a", "hair": "#ffc344"},
+     "crowd": [{"id": 3, "move": 1}, {"monster": "imp"}, {"id": 0, "move": 3, "look": {"shirt": "#9f50ee"}}, {"monster": "slime"}]},
+    {"at": 11.033, "scene": "giant", "monster": "yeti", "cam": "low"}
+  ],
+  "words": [[0.03, 0.17, "in"], [0.17, 0.33, "this"], [0.33, 0.55, "town"]]
+}
