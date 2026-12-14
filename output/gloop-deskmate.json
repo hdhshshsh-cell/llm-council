@@ -1,0 +1,194 @@
+{
+ "name": "Gloop",
+ "shirt": "#2f7bff",
+ "count": 1,
+ "reps": 1,
+ "years": 1,
+ "captionColor": "#ffff29",
+ "duration": 38.6,
+ "hero": {
+  "id": 4,
+  "look": {
+   "shirt": "#2f9e5a",
+   "pants": "#2b3a66",
+   "skin": "#f0c08a",
+   "hair": "#c25a1c"
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "scene": "aerial"
+  },
+  {
+   "at": 2.4,
+   "scene": "school",
+   "cam": "wide",
+   "mood": "flat",
+   "punch": false,
+   "glare": false
+  },
+  {
+   "at": 4.7,
+   "scene": "school",
+   "cam": "two",
+   "punch": false,
+   "glare": false,
+   "tag": "GLOOP",
+   "tagColor": "#c99bff"
+  },
+  {
+   "at": 6.7,
+   "scene": "school",
+   "cam": "him",
+   "punch": false
+  },
+  {
+   "at": 11.4,
+   "scene": "school",
+   "cam": "me",
+   "mood": "angry",
+   "punch": false
+  },
+  {
+   "at": 14.2,
+   "scene": "school",
+   "cam": "side",
+   "mood": "shock",
+   "punch": false
+  },
+  {
+   "at": 15.9,
+   "scene": "school",
+   "cam": "desk",
+   "mood": "flat",
+   "punch": false,
+   "glare": false
+  },
+  {
+   "at": 20.3,
+   "scene": "school",
+   "cam": "me",
+   "mood": "shock",
+   "punch": false
+  },
+  {
+   "at": 22.1,
+   "scene": "school",
+   "cam": "him",
+   "punch": false,
+   "glare": false,
+   "tag": "100",
+   "tagColor": "#5dff6a"
+  },
+  {
+   "at": 24.0,
+   "scene": "school",
+   "place": "hall",
+   "glare": false
+  },
+  {
+   "at": 27.0,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "wide",
+   "glare": false
+  },
+  {
+   "at": 30.1,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "eat",
+   "mood": "flat",
+   "glare": false
+  },
+  {
+   "at": 31.7,
+   "scene": "school",
+   "place": "lunch",
+   "cam": "two",
+   "mood": "angry",
+   "sign": [
+    "TUTOR",
+    "$5",
+    "PER",
+    "QUESTION"
+   ],
+   "glare": false
+  },
+  {
+   "at": 34.6,
+   "scene": "giant",
+   "monster": "imp",
+   "cam": "high",
+   "size": 4.4
+  },
+  {
+   "at": 36.3,
+   "scene": "giant",
+   "monster": "imp",
+   "cam": "low",
+   "size": 4.4,
+   "tag": "BANK",
+   "tagColor": "#ffd21a"
+  }
+ ],
+ "lines": [
+  [
+   0.0,
+   "In this town, every kid gets a monster as a deskmate."
+  ],
+  [
+   4.7,
+   "Mine is called Gloop."
+  ],
+  [
+   6.7,
+   "He has one giant eye, and he uses it to read my test."
+  ],
+  [
+   11.4,
+   "Every answer I write, he copies."
+  ],
+  [
+   14.2,
+   "Even my name."
+  ],
+  [
+   15.9,
+   "So on Friday, I wrote every single answer wrong. On purpose."
+  ],
+  [
+   20.3,
+   "I got a zero."
+  ],
+  [
+   22.1,
+   "Gloop got a hundred."
+  ],
+  [
+   24.0,
+   "Turns out, monsters grade the tests here."
+  ],
+  [
+   27.0,
+   "So now I sit with him at lunch."
+  ],
+  [
+   30.1,
+   "And I copy him."
+  ],
+  [
+   31.7,
+   "He charges five dollars a question."
+  ],
+  [
+   34.6,
+   "And his big brother?"
+  ],
+  [
+   36.3,
+   "He runs the bank."
+  ]
+ ]
+}
