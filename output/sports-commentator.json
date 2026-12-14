@@ -1,0 +1,446 @@
+{
+ "name": "Commentator",
+ "shirt": "#ffb21a",
+ "count": 1,
+ "reps": 1,
+ "years": 1,
+ "captionColor": "#ffffff",
+ "duration": 52.4,
+ "captionStyle": "story",
+ "mic": true,
+ "hero": {
+  "id": 2,
+  "look": {
+   "shirt": "#ffb21a",
+   "pants": "#3a3a46",
+   "skin": "#8a5230",
+   "hair": "#151015",
+   "cap": 15087942
+  }
+ },
+ "buddy": {
+  "skin": 6280026,
+  "belly": 13236134,
+  "dark": 3119674,
+  "hoodie": 15087942,
+  "iris": 1937407,
+  "cap": 15921906
+ },
+ "shots": [
+  {
+   "at": 0,
+   "scene": "school",
+   "punch": false,
+   "cam": "him",
+   "mic": true
+  },
+  {
+   "at": 3.396,
+   "scene": "school",
+   "punch": false,
+   "cam": "two",
+   "mood": "flat"
+  },
+  {
+   "at": 6.322,
+   "scene": "school",
+   "punch": false,
+   "cam": "desk",
+   "mood": "flat"
+  },
+  {
+   "at": 7.811,
+   "scene": "school",
+   "punch": false,
+   "cam": "him"
+  },
+  {
+   "at": 10.658,
+   "scene": "school",
+   "punch": false,
+   "cam": "me",
+   "mood": "flat",
+   "wave": true
+  },
+  {
+   "at": 11.807,
+   "scene": "school",
+   "punch": false,
+   "cam": "two",
+   "mood": "flat",
+   "wave": true
+  },
+  {
+   "at": 13.767,
+   "scene": "school",
+   "punch": false,
+   "cam": "me",
+   "mood": "shock"
+  },
+  {
+   "at": 15.491,
+   "scene": "school",
+   "punch": false,
+   "cam": "him"
+  },
+  {
+   "at": 18.495,
+   "scene": "school",
+   "punch": false,
+   "cam": "side",
+   "mood": "angry"
+  },
+  {
+   "at": 22.047,
+   "scene": "school",
+   "punch": false,
+   "place": "hall",
+   "mood": "flat"
+  },
+  {
+   "at": 25.652,
+   "scene": "school",
+   "punch": false,
+   "place": "lunch",
+   "cam": "eat",
+   "mood": "flat",
+   "milk": true
+  },
+  {
+   "at": 28.238,
+   "scene": "school",
+   "punch": false,
+   "place": "lunch",
+   "cam": "him"
+  },
+  {
+   "at": 31.242,
+   "scene": "school",
+   "punch": false,
+   "place": "lunch",
+   "cam": "wide"
+  },
+  {
+   "at": 34.168,
+   "scene": "school",
+   "punch": false,
+   "place": "lunch",
+   "cam": "me",
+   "mood": "angry"
+  },
+  {
+   "at": 39.758,
+   "scene": "school",
+   "punch": false,
+   "place": "lunch",
+   "cam": "two",
+   "mood": "flat"
+  },
+  {
+   "at": 41.718,
+   "scene": "school",
+   "punch": false,
+   "place": "lunch",
+   "cam": "him"
+  },
+  {
+   "at": 45.845,
+   "scene": "school",
+   "punch": false,
+   "place": "lunch",
+   "cam": "two",
+   "mood": "flat",
+   "sign": [
+    "PODCAST",
+    "EP. 47",
+    "TOPIC:",
+    "THIS GUY"
+   ]
+  },
+  {
+   "at": 49.45,
+   "scene": "school",
+   "punch": false,
+   "place": "lunch",
+   "cam": "me",
+   "mood": "shock"
+  }
+ ],
+ "words": [
+  [
+   0.03,
+   0.63,
+   "There's a kid"
+  ],
+  [
+   0.68,
+   1.19,
+   "in my class"
+  ],
+  [
+   1.24,
+   1.94,
+   "who thinks he's"
+  ],
+  [
+   1.99,
+   3.2,
+   "a *SPORTS* *COMMENTATOR.*"
+  ],
+  [
+   3.43,
+   4.71,
+   "Every single thing"
+  ],
+  [
+   4.76,
+   5.16,
+   "I do,"
+  ],
+  [
+   5.21,
+   6.13,
+   "he narrates."
+  ],
+  [
+   6.35,
+   7.06,
+   "I sharpen my"
+  ],
+  [
+   7.11,
+   7.63,
+   "pencil."
+  ],
+  [
+   7.84,
+   9.15,
+   "\"AND HE'S *SHARPENING!*"
+  ],
+  [
+   9.2,
+   9.86,
+   "LOOK AT THAT"
+  ],
+  [
+   9.91,
+   10.46,
+   "*FORM!*\""
+  ],
+  [
+   10.69,
+   11.23,
+   "I raise my"
+  ],
+  [
+   11.28,
+   11.64,
+   "hand."
+  ],
+  [
+   11.84,
+   12.67,
+   "\"HE'S GOING FOR"
+  ],
+  [
+   12.72,
+   13.49,
+   "IT, *FOLKS!*\""
+  ],
+  [
+   13.8,
+   14.37,
+   "I get the"
+  ],
+  [
+   14.42,
+   15.33,
+   "answer wrong."
+  ],
+  [
+   15.52,
+   16.06,
+   "\"OHHH!"
+  ],
+  [
+   16.11,
+   17.09,
+   "HE *CHOKED* IN"
+  ],
+  [
+   17.14,
+   18.19,
+   "THE *FINALS!*\""
+  ],
+  [
+   18.53,
+   19.26,
+   "Bro."
+  ],
+  [
+   19.31,
+   20.3,
+   "It was a"
+  ],
+  [
+   20.35,
+   21.86,
+   "*pop quiz.*"
+  ],
+  [
+   22.08,
+   22.68,
+   "I walk into"
+  ],
+  [
+   22.73,
+   23.46,
+   "the hallway."
+  ],
+  [
+   23.72,
+   24.58,
+   "\"AND HE'S ENTERING"
+  ],
+  [
+   24.63,
+   25.34,
+   "THE *TUNNEL!*\""
+  ],
+  [
+   25.68,
+   26.17,
+   "I go to"
+  ],
+  [
+   26.22,
+   26.78,
+   "lunch."
+  ],
+  [
+   26.83,
+   27.47,
+   "I open my"
+  ],
+  [
+   27.52,
+   28.01,
+   "milk."
+  ],
+  [
+   28.27,
+   29.27,
+   "\"CLEAN TWIST!"
+  ],
+  [
+   29.32,
+   30.33,
+   "THE CROWD GOES"
+  ],
+  [
+   30.38,
+   31.08,
+   "*WILD!*\""
+  ],
+  [
+   31.27,
+   32.81,
+   "Nobody is cheering."
+  ],
+  [
+   32.86,
+   33.97,
+   "It's just him."
+  ],
+  [
+   34.2,
+   34.97,
+   "So I finally"
+  ],
+  [
+   35.02,
+   35.99,
+   "turn around and"
+  ],
+  [
+   36.04,
+   36.33,
+   "go,"
+  ],
+  [
+   36.55,
+   37.7,
+   "\"Can you PLEASE"
+  ],
+  [
+   37.75,
+   38.57,
+   "shut up for"
+  ],
+  [
+   38.62,
+   39.53,
+   "*ONE* day?\""
+  ],
+  [
+   39.79,
+   40.36,
+   "He puts his"
+  ],
+  [
+   40.41,
+   40.93,
+   "hand on my"
+  ],
+  [
+   40.98,
+   41.55,
+   "shoulder."
+  ],
+  [
+   41.75,
+   42.39,
+   "\"And that,"
+  ],
+  [
+   42.44,
+   43.72,
+   "ladies and gentlemen,"
+  ],
+  [
+   43.77,
+   44.48,
+   "is his first"
+  ],
+  [
+   44.53,
+   45.68,
+   "*TECHNICAL FOUL.*\""
+  ],
+  [
+   45.88,
+   46.44,
+   "Now he has"
+  ],
+  [
+   46.49,
+   47.25,
+   "a *podcast.*"
+  ],
+  [
+   47.44,
+   49.31,
+   "Forty-seven episodes."
+  ],
+  [
+   49.48,
+   50.84,
+   "Every single one"
+  ],
+  [
+   50.89,
+   52.07,
+   "is about *ME.*"
+  ]
+ ]
+}
