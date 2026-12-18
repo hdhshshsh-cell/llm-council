@@ -2,7 +2,7 @@ SPECS 1080x1920 30/1 fps, 1625 frames, 54.167 s; audio: aac 48000 Hz 2ch
 LOUDNESS I:         -14.4 LUFS | LRA:         1.7 LU | Peak:       -1.4 dBFS
 SILENCES none
 FRAMES 1625; black []; unplanned white []; frozen spans >=12f []
-POPS (unplanned frame-diff spikes > 3x local median): [73, 88, 382, 515, 615, 776, 888, 893, 894, 970, 971, 972, 973, 974, 975, 976, 1158]
+POPS (unplanned frame-diff spikes > 3x local median): [73, 88, 108, 138, 172, 382, 391, 392, 423, 515, 615, 776, 888, 893, 894, 912, 970, 971, 972, 973, 974, 975, 976, 1014, 1158]
 MOTION mean diff 3.17; frames with diff<0.3 (held): 3 (0%)
 
 PER SHOT  (luma mean / std / p2 / p98 / saturation mean, medians over the shot)
@@ -47,3 +47,7 @@ PER SHOT  (luma mean / std / p2 / p98 / saturation mean, medians over the shot)
 - Captions are one word at a time, yellow #FFD21F with a thick black outline, centred at 68 % of the height. They reach 18-82 % of the width and 64.6-72.6 % of the height, which keeps them clear of the Shorts safe-zone overlays.
 - All 34 shots are 0.83-2.6 s long. Only the rapid "rock" beat is under 1 s.
 - Not checked: how it plays on a phone with the platform's UI over it, and the music licence (the bed is the skill's bundled `numbers-bgm.mp3`).
+
+## Re-render: box-top fix
+- The top faces of the present boxes flickered (z-fighting: the ribbons and the inside panel sat on the same plane as the box top). Ribbons now stand clear of the faces, the inside panel shows only while a lid is open, and the camera depth range is tighter (near 0.6, far 1200).
+- Re-rendered all 1625 frames and re-ran QA: same specs, loudness and length. The extra spikes (108, 138, 172, 391-392, 423, 912, 1014) were checked by eye: lids opening, scores landing and caption-word changes.
