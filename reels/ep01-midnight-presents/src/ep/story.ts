@@ -187,7 +187,7 @@ export class Director {
     breathe(c.hero, f, 1);
     c.hero.setFace(he, talking(f, htalk), he !== "wink" && blinkAt(f, 0.3));
     if (f >= popAt) w.poseConfetti(f, popAt, c.hero.headTop().add(new THREE.Vector3(0, -1, 0))); else w.confetti.visible = false;
-    if (shot === "what-did-you-get" || shot === "i-am-one" || shot === "not-a-kid") w.confetti.visible = false;
+    if (shot === "what-did-you-get" || shot === "i-am-one" || shot === "not-a-kid" || shot === "dot-stares") w.confetti.visible = false;
 
     // ---- Dot
     if (si >= 16) {
