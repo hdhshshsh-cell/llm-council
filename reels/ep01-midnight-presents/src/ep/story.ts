@@ -33,19 +33,19 @@ const mid = (a: V, b: V, y: number): V => [(a[0] + b[0]) / 2, y, (a[2] + b[2]) /
 export const SHOTS: Shot[] = [
   S(0, "hook-gift", up(HOOKG, 2.6), 8, 9.5, 1.2, 50, 0.1),                              // a present pops open, clock at 12 behind
   S(W(0, 3) - 2, "pile-pop", [0, 3.2, -3], -4, 17, 3.5, 52, 0.08),                     // "Christmas presents open themselves"
-  S(W(0, 8) - 2, "clock", [0, 22, -20], 0, 13, 0, 46, 0.05),                         // "at midnight"
-  S(W(0, 9) - 2, "judge", up(GUSG, 1.6), -8, 7, 1.0, 46, 0.08),                        // "and judge what you bought"
+  S(W(0, 7) - 2, "clock", [0, 22, -20], 0, 13, 0, 46, 0.05),                         // "at midnight"
+  S(W(0, 10) - 2, "judge", up(GUSG, 1.6), -8, 7, 1.0, 46, 0.08),                        // "and judge what you bought"
   S(W(1, 0) - 2, "bad-score", [-2.2, 2.6, -0.8], 18, 10, 1.6, 50, 0.07),               // "One bad gift, one bad score"
   S(W(2, 0) - 2, "gus-wide", mid(GUS, GUSG, 2.7), 6, 11, 1.6, 50, 0.06),               // "Grandpa Gus bought socks again"
   S(W(2, 5) - 2, "gus-score", mid(GUS, GUSG, 2.4), -20, 9, 1.0, 48, 0.08),             // "Two out of ten"
   S(W(2, 9) - 2, "gus-yawn", up(GUSG, 2.0), 14, 7.5, 0.8, 46, 0.08),                   // "The box yawned"
   S(W(3, 0) - 2, "mayor-proud", mid(MAYOR, MAYG, 3.0), -6, 11.5, 0.4, 50, 0.06),       // "The mayor bought a golden statue of himself"
   S(W(3, 8) - 2, "mayor-zero", up(MAYG, 2.2), 16, 7.5, 0.6, 46, 0.08),                 // "Zero"
-  S(W(3, 9) - 2, "mayor-hit", mid(MAYOR, MAYG, 2.6), 24, 11, 1.4, 52, 0.05),           // "The box spat it out"
+  S(W(3, 11) - 3, "mayor-hit", mid(MAYOR, MAYG, 2.6), 24, 11, 1.4, 52, 0.05),           // "The box spat it out"
   S(W(4, 0) - 2, "plum-cake", mid(PLUM, PLUMG, 2.8), 8, 11, 1.4, 50, 0.06),            // "One fruitcake got minus four"
   S(W(4, 5) - 2, "box-leaves", up(PLUMG, 2.0), 70, 12, 1.2, 50, 0.04),                 // "and its box moved out of town"
   S(W(5, 0) - 2, "crowd-scared", [0, 3.4, 0], 0, 24, 5, 52, 0.06),                     // "Everybody here is scared of midnight"
-  S(W(5, 6) - 2, "except-me", up(HERO, 3.2), -14, 8.2, -0.6, 50, 0.1),                 // "Except me" (low angle hero)
+  S(W(5, 6) - 5, "except-me", up(HERO, 3.2), -14, 8.2, -0.6, 50, 0.1),                 // "Except me" (low angle hero)
   S(W(6, 0) - 2, "ten-ten", mid(HERO, GIFT, 2.8), 10, 10.5, 1.2, 50, 0.07),            // "Every gift I give gets ten out of ten"
   S(W(7, 0) - 2, "dot-doubt", mid(HERO, DOT, 2.9), -4, 13, 1.6, 50, 0.06),             // "My best friend Dot said that's impossible"
   S(W(8, 0) - 2, "dot-worst", up(DOT, 3.0), -18, 8.5, 0.8, 50, 0.08),                  // "So she made me buy the worst thing in the store"
@@ -127,7 +127,7 @@ export class Director {
     add(makeSticker("10", GRN, 1.4, W(10, 2), 18, () => G.potato.top().add(new THREE.Vector3(0, 0.8, 0))));
     add(makeSticker("10", GRN, 1.4, W(10, 5), 18, () => G.rock.top().add(new THREE.Vector3(0, 0.8, 0))));
     add(makeSticker("10", GRN, 1.4, W(10, 9), 30, () => G.empty.top().add(new THREE.Vector3(0, 0.8, 0))));
-    add(makeSticker("!!!", RED, 1.0, W(11, 0), 22, () => c.dot.headTop().add(new THREE.Vector3(0, 0.5, 0))));
+    add(makeSticker("!!!", RED, 1.0, W(11, 0), 22, () => c.dot.headTop().add(new THREE.Vector3(-1.9, -1.4, 0))));
     add(makeSticker("POP!", Y, 1.6, W(12, 11), 28, () => c.hero.headTop().add(new THREE.Vector3(0.7, -0.2, 0))));
     add(makeSticker("?", Y, 1.2, W(16, 5), 40, () => c.hero.headTop().add(new THREE.Vector3(1.6, 1.0, 0))));
   }

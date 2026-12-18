@@ -4,3 +4,7 @@ out/stills/
 audio/*.wav
 story/voice/*.wav
 out/sheet_*.jpg
+out/captions/
+out/render.log
+out/qa/
+out/stills/

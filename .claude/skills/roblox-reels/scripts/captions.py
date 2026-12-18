@@ -12,10 +12,13 @@ ap.add_argument('--fps', type=int, default=30); ap.add_argument('--frames', type
 ap.add_argument('--y', type=float, default=0.715); ap.add_argument('--size', type=float, default=0.032)
 ap.add_argument('--max-width', type=float, default=0.68); ap.add_argument('--max-words', type=int, default=3)
 ap.add_argument('--gap', type=float, default=0.30); ap.add_argument('--hold', type=float, default=0.25)
-ap.add_argument('--font', default='/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf')
+ap.add_argument('--font', default='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf')
 ap.add_argument('--key-color', default='FFD21F'); ap.add_argument('--keys', default='')
 ap.add_argument('--keep', action='append', default=[])
 ap.add_argument('--case', choices=['upper', 'lower'], default='upper')  # lower = one-word style from references/direction.md
+ap.add_argument('--fill', default='')  # one colour for every word (e.g. FFD21F), overrides white/key colours
+ap.add_argument('--stroke-k', type=float, default=0.13); ap.add_argument('--shadow-k', type=float, default=0.09)
+ap.add_argument('--strip-punct', action='store_true')
 ap.add_argument('--shout', default='')  # words always UPPERCASE with '!' kept (the refrain), comma-separated
 a = ap.parse_args()
 W, H = a.w, a.h
@@ -23,10 +26,11 @@ words = json.load(open(a.words))
 KEYS = set(k.strip().upper() for k in a.keys.split(',') if k.strip())
 GLUE = {'the', 'a', 'an', 'of', 'to', 'at', 'my', 'your', 'his', 'her', 'is', 'and', 'with', 'for', 'one', 'that', 'has', 'i', 'so', 'then', 'just', 'way', 'their', 'your', 'you'}
 font = ImageFont.truetype(a.font, round(a.size * H))
-stroke = max(2, round(a.size * H * 0.13)); shadow = max(2, round(a.size * H * 0.09))
+stroke = max(2, round(a.size * H * a.stroke_k)); shadow = max(0, round(a.size * H * a.shadow_k))
 SHOUT = set(k.strip().upper() for k in a.shout.split(',') if k.strip())
 def clean(s):
     s = re.sub(r'["“”]', '', s)
+    if a.strip_punct: s = re.sub(r'[.,;:]+$', '', s)
     if a.case == 'upper' or re.sub(r'[^A-Za-z]', '', s).upper() in SHOUT: return s.upper()
     return s.lower()
 measure = lambda text: font.getlength(text) + 2 * stroke + shadow
@@ -95,7 +99,7 @@ def draw(cap, scale):
             if pass_ == 'shadow':
                 d.text((xx + sh, top + sh), t, font=big, fill=(0, 0, 0, 255), stroke_width=st, stroke_fill=(0, 0, 0, 255))
             else:
-                col = tuple(int(a.key_color[i:i + 2], 16) for i in (0, 2, 4)) + (255,) if key else (255, 255, 255, 255)
+                col = tuple(int((a.fill or a.key_color)[i:i + 2], 16) for i in (0, 2, 4)) + (255,) if (key or a.fill) else (255, 255, 255, 255)
                 d.text((xx, top), t, font=big, fill=col, stroke_width=st, stroke_fill=(0, 0, 0, 255))
             xx += wdt + sp
     return img
