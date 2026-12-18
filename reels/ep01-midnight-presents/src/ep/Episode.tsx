@@ -26,7 +26,7 @@ export const Episode: React.FC = () => {
   const flash = f >= FLASH_AT && f < FLASH_AT + 4 ? [0.85, 0.6, 0.35, 0.12][f - FLASH_AT] : 0;
   return (
     <AbsoluteFill style={{ background: SKY_HOR }}>
-      <ThreeCanvas width={1080} height={1920} shadows gl={{ antialias: true, preserveDrawingBuffer: true }} camera={{ fov: 50, near: 0.2, far: 1500 }}>
+      <ThreeCanvas width={1080} height={1920} shadows gl={{ antialias: true, preserveDrawingBuffer: true }} camera={{ fov: 50, near: 0.6, far: 1200 }}>
         <Inner />
       </ThreeCanvas>
       {flash > 0 && <AbsoluteFill style={{ background: "#fffbe8", opacity: flash }} />}

@@ -180,30 +180,35 @@ export class Present {
   lid = new THREE.Group();
   contents = new THREE.Group();
   faceMat: THREE.MeshBasicMaterial;
+  inside!: THREE.Mesh;
   w: number; h: number; d: number;
   constructor(public color: string, public ribbon: string, s = 1.6, h?: number) {
     const w = s, d = s * 0.95; h = h ?? s * 0.85;
     this.w = w; this.h = h; this.d = d;
     this.root.add(this.body);
     box(this.body, w, h, d, color, 0, h / 2, 0);
-    box(this.body, w * 0.18, h + 0.01, d + 0.02, ribbon, 0, h / 2, 0, false);
-    box(this.body, w + 0.02, h + 0.01, d * 0.18, ribbon, 0, h / 2, 0, false);
-    // inside (dark) visible when the lid is open
-    box(this.body, w * 0.9, 0.04, d * 0.9, "#7a5a8a", 0, h - 0.02, 0, false);
+    // Ribbons stand clear of the box faces (0.04) and stop just under its top face, so no two surfaces are ever
+    // coplanar: coplanar faces z-fight and flicker (the "glitching box tops" of the first render).
+    const rh = h - 0.006, ry = rh / 2;
+    box(this.body, w * 0.18, rh, d + 0.08, ribbon, 0, ry, 0, false);
+    box(this.body, w + 0.08, rh, d * 0.18, ribbon, 0, ry, 0, false);
+    // inside (dark), raised clear of the top face; hidden while the lid is shut
+    this.inside = box(this.body, w * 0.84, 0.02, d * 0.84, "#7a5a8a", 0, h + 0.014, 0, false);
     this.lid.position.set(0, h, -d / 2); this.body.add(this.lid);
     box(this.lid, w + 0.16, 0.3, d + 0.16, color, 0, 0.15, d / 2);
-    box(this.lid, w * 0.19, 0.32, d + 0.18, ribbon, 0, 0.15, d / 2, false);
-    box(this.lid, w + 0.18, 0.32, d * 0.19, ribbon, 0, 0.15, d / 2, false);
-    const b1 = box(this.lid, w * 0.36, w * 0.22, 0.2, ribbon, -w * 0.18, 0.4, d / 2); b1.rotation.z = 0.4;
-    const b2 = box(this.lid, w * 0.36, w * 0.22, 0.2, ribbon, w * 0.18, 0.4, d / 2); b2.rotation.z = -0.4;
+    box(this.lid, w * 0.19, 0.36, d + 0.24, ribbon, 0, 0.15, d / 2, false);
+    box(this.lid, w + 0.24, 0.36, d * 0.19, ribbon, 0, 0.15, d / 2, false);
+    const b1 = box(this.lid, w * 0.36, w * 0.22, 0.2, ribbon, -w * 0.18, 0.45, d / 2); b1.rotation.z = 0.4;
+    const b2 = box(this.lid, w * 0.36, w * 0.22, 0.2, ribbon, w * 0.18, 0.45, d / 2); b2.rotation.z = -0.4;
     this.faceMat = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false });
     const fp = new THREE.Mesh(new THREE.PlaneGeometry(w * 0.95, w * 0.95), this.faceMat);
-    fp.position.set(0, h * 0.5, d / 2 + 0.02); this.body.add(fp);
+    fp.position.set(0, h * 0.5, d / 2 + 0.07); this.body.add(fp);
     this.contents.position.set(0, h * 0.6, 0); this.body.add(this.contents);
   }
   /** open 0..1 (lid swings back), content rise 0..1 */
   pose(open: number, rise: number, e: Expr, talk = false, blink = false) {
     this.lid.rotation.x = -open * 2.0;
+    this.inside.visible = open > 0.02;
     this.contents.visible = rise > 0.01;
     this.contents.position.y = this.h * 0.4 + rise * (this.h * 0.75 + 0.5);
     const t = faceTex(e, talk, blink, "#ff7aa8", INK);
