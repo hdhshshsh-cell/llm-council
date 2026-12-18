@@ -1,0 +1,6 @@
+node_modules/
+out/frames/
+out/stills/
+audio/*.wav
+story/voice/*.wav
+out/sheet_*.jpg
