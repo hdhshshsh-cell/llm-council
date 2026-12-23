@@ -58,7 +58,7 @@ export class Director extends Rig {
     super(w, SHOTS, [W(2, 9), W(10, 7), W(8, 5)]); const Yl = "#ffd23f", R = "#ff4f6d", Wh = "#ffffff";
     this.add("ME! ME!", Yl, 1.6, W(1, 3), 26, [A, 9.4, 3]); this.add("RISE!", Yl, 2.6, W(2, 9), 26, [K, 20.6, -2]); this.add("90", R, 2.0, W(3, 12), 28, [D + 2.0, 9.2, 3]); this.add("NOPE", R, 1.9, W(4, 8), 28, [D - 0.6, 10.2, 4]);
     this.add("NIGHT 7", Yl, 2.0, W(5, 6), 40, [D, 10.4, 4]); this.add("PLAN 1", Yl, 2.0, W(8, 0), 22, [D, 10.4, 4]); this.add("PLAN 2", Yl, 1.9, W(9, 0), 28, [A, 11.0, 3]); this.add("PLAN 3", Yl, 1.8, W(10, 0), 28, [D, 9.8, 4]);
-    this.add("STOP!", R, 1.5, W(10, 7), 24, [D, 7.5, 4]); this.add("BONK", Wh, 1.6, W(12, 10), 20, [A, 7.6, 3]); this.add("PAPER", Yl, 2.0, W(19, 3), 28, [A, 5.0, 2]); this.add("SHH", Wh, 0.95, W(20, 3), 30, [A - 1.2, 7.3, 3]);
+    this.add("STOP!", R, 1.5, W(10, 7), 24, [D, 7.5, 4]); this.add("BONK", Wh, 1.6, W(12, 10), 20, [A, 7.6, 3]); this.add("SHH", Wh, 0.95, W(20, 3), 30, [A - 1.2, 7.3, 3]);
   }
   update(f: number, cam: THREE.PerspectiveCamera) {
     const w = this.w, c = w.cast, he = c.hero, m = w.moon, nm = this.shot(f).name, s0 = this.shot(f).a;
