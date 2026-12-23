@@ -1,4 +1,5 @@
 # Sound for "The Shrinking House": event table of synthesized SFX on visible events + the skill's music bed,
+# After this: ffmpeg -i audio/mix_raw.wav -af "loudnorm=I=-14:TP=-1.5:LRA=7,aresample=192000,alimiter=limit=0.76:attack=2:release=60:level=disabled" -ar 48000 audio/mix.wav
 # ducked under the voice. Output 48 kHz stereo, exact video length. Run from the project folder.
 import json, numpy as np, soundfile as sf
 from scipy.signal import butter, lfilter

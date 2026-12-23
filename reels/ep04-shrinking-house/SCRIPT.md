@@ -45,5 +45,5 @@ The hero's house never shrinks because it is a painted cardboard front. Dot push
 ## Loop
 "So believe me when I tell you..." runs straight into "In this town, every time you lie..."
 
-## Still to do after approval
-Sound effects and music mix, burned-in captions, full render, QA, contact sheet.
+## Status
+Rendered. See `final/` for the MP4, contact sheet and QA report.
