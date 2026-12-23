@@ -79,7 +79,10 @@ export class World {
     this.sun = new THREE.DirectionalLight("#ffffff", 1); this.sun.castShadow = true; this.sun.shadow.mapSize.set(2048, 2048); this.sun.shadow.radius = 6; this.sun.shadow.bias = -0.0006; this.sun.shadow.normalBias = 0.05;
     const sc = this.sun.shadow.camera; sc.left = -34; sc.right = 34; sc.top = 36; sc.bottom = -30; sc.near = 1; sc.far = 150; R.add(this.sun); R.add(this.sun.target);
     this.lamp = new THREE.PointLight("#ffb45e", 0, 40, 1.6); R.add(this.lamp);
-    const flat = (w: number, d: number, c: string, x: number, z: number, y: number) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), mat(c)); m.rotation.x = -Math.PI / 2; m.position.set(x, y, z); m.receiveShadow = true; R.add(m); };
+    const flat = (w: number, d: number, c: string, x: number, z: number, y: number) => { // Ground layers are painted in order (lowest first) before everything else, with no depth test between them:
+      // nearly coplanar planes this large otherwise swap places for single frames.
+      const g = (mat(c) as THREE.MeshLambertMaterial).clone(); g.depthTest = g.depthWrite = false;
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), g); m.rotation.x = -Math.PI / 2; m.position.set(x, y, z); m.receiveShadow = true; m.renderOrder = -9 + y * 10; R.add(m); };
     flat(2600, 700, "#5fb59a", 520, 0, 0);
     const wc = ["#ffb3d1", "#ffe58a", "#c6b5ff", "#9ad4ff", "#ffbd94", "#8fe8c6"], rc = ["#e0608f", "#6a5ad8", "#35a98a", "#e8854a"], dc = ["#35a98a", "#e0608f", "#6a5ad8", "#e8854a"], r = rng(5);
     // moon and stars
