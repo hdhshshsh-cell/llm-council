@@ -1,0 +1,20 @@
+In this town, the more important you are, the taller your hat grows.|0.3
+You can't fake it. People have tried.|0.25
+The baker's hat is as tall as a wedding cake.|0.25
+Grandpa Gus has a hat the size of a button. He sleeps great.|0.3
+The mayor's hat is so tall, it has a red light on top for the airplanes.|0.35
+But me? I've always had the smallest hat in town.|0.4
+Then on Monday, it started growing.|0.3
+By Tuesday, it was taller than Dot. By Wednesday, it was taller than my house.|0.4
+I needed a plan.
+Plan one. Cut it. It grew back double.|0.35
+Plan two. Do something unimportant. So I sat in the mud for an hour. It grew even faster.|0.35
+Plan three. Give it to the mayor. I put it on his head, and it shrank to nothing.|0.45
+Everybody stared at me. They said, what did you do? I said, I didn't do anything!|0.5
+Then a kid I barely knew raised his hand. His name was Milo.|0.45
+He said, "On Monday, you sat with me at lunch."|0.6
+I said, that's it? And he said, "Nobody ever did that before."|0.75
+So we checked the rule book. Everybody had been reading it wrong.|0.35
+It doesn't say how important you are. It says how important you are to somebody.|0.7
+Then the mayor's hat fell over. It was held up with sticks.|0.35
+He begged us not to tell. So now he just walks around saying|0.1

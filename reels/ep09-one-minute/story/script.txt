@@ -1,0 +1,21 @@
+In this town, every pet can talk for one minute a year.|0.3
+Nobody wastes it.
+The baker's cat used it to review his cooking. Two stars.|0.3
+Grandpa Gus has a dog. The dog said one word for the whole minute. Ball.|0.3
+The mayor's parrot told everybody his secrets. The mayor does not have a parrot anymore.|0.35
+But me? I have a goldfish named Soup.|0.35
+Last night, at midnight, Soup swam up to the glass and whispered, "He's behind you."|0.6
+I turned around. There was nobody there.|0.45
+I needed a plan.
+Plan one. Lock the door. Soup said, "He's already inside."|0.4
+Plan two. Hide in the closet. Soup said, "He's in here too."|0.4
+Plan three. Run. So I grabbed the bowl, and I ran all the way across town.
+Soup said, "He's faster than you."|0.45
+There were ten seconds left. So I finally asked, who is he?|0.6
+And Soup said, "The first Soup."|0.6
+I said, what do you mean, the first one?|0.3
+Soup said, "I'm number nine. They keep buying new ones, so you won't be sad."|0.5
+"But he never left. None of us do."|0.7
+So I turned around again. And this time, I waved.|0.4
+Eight little lights waved back.|0.8
+Now I say goodnight to all nine of them. And I can't wait for next year, because|0.1
