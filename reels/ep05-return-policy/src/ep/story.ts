@@ -95,7 +95,7 @@ export class Director {
     add("NOPE", GR, 1.2, W(1, 1), 24, [K - 2.4, 7.1, 0.5]);
     add("STICKY", RED, 1.5, W(2, 4), 24, [X.dot + 1.2, 5.7, 3.4]);
     add("DING!", Y, 1.3, W(2, 9), 20, [X.dot + 0.3, 6.6, 3.4]);
-    add("MM-HMM", WH, 1.3, W(3, 7), 26, [X.dot + 1.8, 5.6, 3.4]);
+    add("MM-HMM", WH, 1.3, W(3, 7), 26, [X.dot + 0.9, 6.3, 3.4]);
     add("UPGRADE", GR, 2.6, W(4, 6), 26, [X.mayor - 0.2, 14.0, 3]);
     add("HELP", RED, 2.4, W(4, 9), 34, [X.mayor + 1.0, 16.2, 3]);
     add("60 YEARS", Y, 1.7, W(5, 3), 26, [X.plum, 7.3, 3]);

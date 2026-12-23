@@ -18,7 +18,7 @@
   502   16.73s  aha
   551   18.37s  gus on shelf
   622   20.73s  day 29
-  658   21.93s  slurp
+  670   22.33s  slurp
   694   23.13s  chomp
   738   24.60s  kevin
   777   25.90s  not kevin
@@ -30,8 +30,8 @@
  1040   34.67s  scan 2
  1074   35.80s  not found 2
  1108   36.93s  scan me
- 1146   38.20s  BEEP
- 1149   38.30s  BEEP low
+ 1156   38.53s  BEEP
+ 1156   38.53s  BEEP low
  1226   40.87s  receipt out
  1259   41.97s  receipt slam
  1312   43.73s  name
