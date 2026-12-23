@@ -189,6 +189,7 @@ export class Director {
       }
       P.needsUpdate = true; b.geometry.computeVertexNormals(); b.position.y = 4.2 + drop * 12;
     }
+    if (is("plan-two")) mirrorRun(5.5);
     if (is("plan-two")) { at(he, B - 3.0, 0, Math.PI - 0.8); const k = clamp01((f - W(11, 2)) / 10); he.armL.rotation.x = he.armR.rotation.x = -2.7 * (1 - k * 0.6); he.setFace("angry", false, false); }
     if (is("blanket")) { at(he, B - 1.2, 1.6, 0.05); hips(he); he.setFace("smug", false, false); }
     if (is("ten-later")) { at(he, B - 3.3, 0.6, 0.1); he.setFace("happy", false, false); hips(he); }
